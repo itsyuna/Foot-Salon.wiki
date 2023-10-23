@@ -147,19 +147,19 @@ const MatchList = styled(Tr)<{ isFinish: boolean }>`
 
 ### 🖥 View
 <details>
- <summary>Home page</summary>
- <img width="600" alt="Home page" src="https://github.com/itsyuna/Foot-Salon/assets/78221818/7e50e1b9-e17c-4ce8-b398-bf658e90eecf">
+ <summary>Home page</summary>  
+ <img width="800" alt="Home_크기_조절" src="https://github.com/itsyuna/Foot-Salon/assets/78221818/836b9075-9f19-4ffd-a1b7-5b2fadfabfdf">
 </details>
 
 <details>
  <summary>각 리그별 팀 / 득점자 순위 테이블</summary>
- <img width="369" alt="팀,득점자 순위 테이블" src="https://github.com/itsyuna/Foot-Salon/assets/78221818/28f4533d-8a55-4ddf-8643-f646ff43eced">
+ <img width="569" alt="팀,득점자 순위 테이블" src="https://github.com/itsyuna/Foot-Salon/assets/78221818/28f4533d-8a55-4ddf-8643-f646ff43eced">
 </details>
 
 <details>
  <summary>남자축구 국가대표 경기 일정</summary>
- <img width="703" alt="남자축구 국가대표 경기 일정 1-1" src="https://github.com/itsyuna/Foot-Salon/assets/78221818/4804e265-79da-4ccd-83ce-ecd9c36b21b1">
- <img width="700" alt="남자축구 국가대표 경기 일정 1-2" src="https://github.com/itsyuna/Foot-Salon/assets/78221818/477ae0ab-b266-4a8f-a1fa-d832ccd9c982">
+ <img width="803" alt="남자축구 국가대표 경기 일정 1-1" src="https://github.com/itsyuna/Foot-Salon/assets/78221818/4804e265-79da-4ccd-83ce-ecd9c36b21b1">
+ <img width="800" alt="남자축구 국가대표 경기 일정 1-2" src="https://github.com/itsyuna/Foot-Salon/assets/78221818/477ae0ab-b266-4a8f-a1fa-d832ccd9c982">
 </details>
 
 
