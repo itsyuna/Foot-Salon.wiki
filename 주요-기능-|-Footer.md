@@ -6,10 +6,10 @@
 
 <br>
     
-### ✔️ [Left] Contact 정보 
+#### ✔️ [Left] Contact 정보 
 - Github / Email - 관리자(개발자)에게 이메일 보내기
 
-### ✔️ [Right] 축구 명언
+#### ✔️ [Right] 축구 명언
 
 <br>
 
