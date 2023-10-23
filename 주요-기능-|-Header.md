@@ -18,6 +18,7 @@
 
 ``` JavaScript
  const Header = () => {
+  // User의 Nickname과 Login 상태 가져오기
   const userNickname = useAppSelector((state) => state.user.nickname);
   const isLoggedIn = useAppSelector((state) => state.user.isLoggedIn);
 
