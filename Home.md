@@ -45,7 +45,7 @@ Foot Salon은 축구를 좋아하는 사람들이 모여 정보를 공유하고,
 - Figma를 활용하여 전체 UI 디자인 및 설계
 - Atomic Design Pattern을 활용하여 프로젝트 구조 설계
 - React Hook Form을 활용하여 Form 작성
-- React Hook을 적절히 활용하여 최적화
+- Rendering 최적화
 - Semantic tag를 사용하여 웹 접근성 향상, SEO 최적화
 - 가독성 향상, 유지보수를 위하여 프로젝트 진행 중, 진행 후 Code Refactoring
 
