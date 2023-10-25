@@ -163,7 +163,7 @@ const MatchList = styled(Tr)<{ isFinish: boolean }>`
 </details>
 
 <details>
- <summary>에러처리</summary>
+ <summary>에러 처리</summary>
 
  <br>
 
