@@ -162,4 +162,26 @@ const MatchList = styled(Tr)<{ isFinish: boolean }>`
  <img width="800" alt="남자축구 국가대표 경기 일정 1-2" src="https://github.com/itsyuna/Foot-Salon/assets/78221818/477ae0ab-b266-4a8f-a1fa-d832ccd9c982">
 </details>
 
+<details>
+ <summary>에러처리</summary>
+
+ <br>
+
+ 🔻 **로딩 중**  
+ <img width="440" alt="Home-loading" src="https://github.com/itsyuna/Foot-Salon/assets/78221818/fda17bf1-a7bb-4ca7-978e-e20376559358">
+ <br>
+
+ 🔻 **에러 발생 시**  
+ <img width="441" alt="에러 발생 시" src="https://github.com/itsyuna/Foot-Salon/assets/78221818/4667b720-d3c6-4ead-8bbd-b99e2ea05d17">
+
+ <br>
+
+ 🔻 **데이터가 비어 있을 시**  
+ <img width="439" alt="데이터가 없을 시" src="https://github.com/itsyuna/Foot-Salon/assets/78221818/dea701d5-7b15-4d11-8374-c6c3750b6bf2">
+
+ <br>
+
+</details>
+
+
 
