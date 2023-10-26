@@ -144,7 +144,7 @@ return (
 ### 🖥 View
 <details>
  <summary>Photos page</summary>
- <img width="847" alt="Photos page" src="https://github.com/itsyuna/Foot-Salon/assets/78221818/0ba4c475-23fe-48c6-8c50-180e6ba78b48">
+ <img width="847" alt="Photos page" src="https://github.com/itsyuna/Foot-Salon/assets/78221818/0ba4c475-23fe-48c6-8c50-180e6ba78b48">  
 </details>
 
 <details>
@@ -155,7 +155,6 @@ return (
 <details>
  <summary>사진 수정하기</summary>
  <img width="700" alt="Edit photo" src="https://github.com/itsyuna/Foot-Salon/assets/78221818/36ce3f30-4782-4745-b20b-2c3d1f4c362c">
-
 </details>
 
 <details>
@@ -168,7 +167,7 @@ return (
  <img width="866" alt="Search keyword" src="https://github.com/itsyuna/Foot-Salon/assets/78221818/e076b40c-c8ff-4c07-aea1-3df5115d7e75">
 </details>
 
-<br>  
-
+<details>
+ <summary>사진 Posting이 없을 시</summary>  
+ <img width="768" alt="사진 Posting이 없을 시" src="https://github.com/itsyuna/Foot-Salon/assets/78221818/a79168c3-9fee-4842-97eb-ecfc4b2adf40">
 </details>
-
