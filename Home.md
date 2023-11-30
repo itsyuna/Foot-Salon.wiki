@@ -40,6 +40,7 @@ Foot Salon은 축구를 좋아하는 사람들이 모여 정보를 공유하고,
 <br>
 
 🔻 **프로젝트 특징**
+- 반응형 웹, 웹 표준&웹 접근성을 고려하여 UI 개발
 - 로고,아이콘 등 디자인 및 제작
 > <img width="349" alt="로고,아이콘 디자인 및 제작" src="https://github.com/itsyuna/Foot-Salon/assets/78221818/c0fa8e82-4a1b-43c1-a95e-dacc81776070">
 - Figma를 활용하여 전체 UI 디자인 및 설계
